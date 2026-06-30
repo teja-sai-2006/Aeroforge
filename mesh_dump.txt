@@ -1,0 +1,1199 @@
+
+======================================================================
+  Red Bull RB20
+======================================================================
+
+  MESHES (174):
+    [0] Object_0
+    [1] Object_1
+    [2] Object_2
+    [3] Object_3
+    [4] Object_4
+    [5] Object_5
+    [6] Object_6
+    [7] Object_7
+    [8] Object_8
+    [9] Object_9
+    [10] Object_10
+    [11] Object_11
+    [12] Object_12
+    [13] Object_13
+    [14] Object_14
+    [15] Object_15
+    [16] Object_16
+    [17] Object_17
+    [18] Object_18
+    [19] Object_19
+    [20] Object_20
+    [21] Object_21
+    [22] Object_22
+    [23] Object_23
+    [24] Object_24
+    [25] Object_25
+    [26] Object_26
+    [27] Object_27
+    [28] Object_28
+    [29] Object_29
+    [30] Object_30
+    [31] Object_31
+    [32] Object_32
+    [33] Object_33
+    [34] Object_34
+    [35] Object_35
+    [36] Object_36
+    [37] Object_37
+    [38] Object_38
+    [39] Object_39
+    [40] Object_40
+    [41] Object_41
+    [42] Object_42
+    [43] Object_43
+    [44] Object_44
+    [45] Object_45
+    [46] Object_46
+    [47] Object_47
+    [48] Object_48
+    [49] Object_49
+    [50] Object_50
+    [51] Object_51
+    [52] Object_52
+    [53] Object_53
+    [54] Object_54
+    [55] Object_55
+    [56] Object_56
+    [57] Object_57
+    [58] Object_58
+    [59] Object_59
+    [60] Object_60
+    [61] Object_61
+    [62] Object_62
+    [63] Object_63
+    [64] Object_64
+    [65] Object_65
+    [66] Object_66
+    [67] Object_67
+    [68] Object_68
+    [69] Object_69
+    [70] Object_70
+    [71] Object_71
+    [72] Object_72
+    [73] Object_73
+    [74] Object_74
+    [75] Object_75
+    [76] Object_76
+    [77] Object_77
+    [78] Object_78
+    [79] Object_79
+    [80] Object_80
+    [81] Object_81
+    [82] Object_82
+    [83] Object_83
+    [84] Object_84
+    [85] Object_85
+    [86] Object_86
+    [87] Object_87
+    [88] Object_88
+    [89] Object_89
+    [90] Object_90
+    [91] Object_91
+    [92] Object_92
+    [93] Object_93
+    [94] Object_94
+    [95] Object_95
+    [96] Object_96
+    [97] Object_97
+    [98] Object_98
+    [99] Object_99
+    [100] Object_100
+    [101] Object_101
+    [102] Object_102
+    [103] Object_103
+    [104] Object_104
+    [105] Object_105
+    [106] Object_106
+    [107] Object_107
+    [108] Object_108
+    [109] Object_109
+    [110] Object_110
+    [111] Object_111
+    [112] Object_112
+    [113] Object_113
+    [114] Object_114
+    [115] Object_115
+    [116] Object_116
+    [117] Object_117
+    [118] Object_118
+    [119] Object_119
+    [120] Object_120
+    [121] Object_121
+    [122] Object_122
+    [123] Object_123
+    [124] Object_124
+    [125] Object_125
+    [126] Object_126
+    [127] Object_127
+    [128] Object_128
+    [129] Object_129
+    [130] Object_130
+    [131] Object_131
+    [132] Object_132
+    [133] Object_133
+    [134] Object_134
+    [135] Object_135
+    [136] Object_136
+    [137] Object_137
+    [138] Object_138
+    [139] Object_139
+    [140] Object_140
+    [141] Object_141
+    [142] Object_142
+    [143] Object_143
+    [144] Object_144
+    [145] Object_145
+    [146] Object_146
+    [147] Object_147
+    [148] Object_148
+    [149] Object_149
+    [150] Object_150
+    [151] Object_151
+    [152] Object_152
+    [153] Object_153
+    [154] Object_154
+    [155] Object_155
+    [156] Object_156
+    [157] Object_157
+    [158] Object_158
+    [159] Object_159
+    [160] Object_160
+    [161] Object_161
+    [162] Object_162
+    [163] Object_163
+    [164] Object_164
+    [165] Object_165
+    [166] Object_166
+    [167] Object_167
+    [168] Object_168
+    [169] Object_169
+    [170] Object_170
+    [171] Object_171
+    [172] Object_172
+    [173] Object_173
+
+  NODES (406):
+    [4] NODE="Object_4" → MESH="Object_0"
+    [7] NODE="Object_7" → MESH="Object_1"
+    [9] NODE="Object_9" → MESH="Object_2"
+    [11] NODE="Object_11" → MESH="Object_3"
+    [13] NODE="Object_13" → MESH="Object_4"
+    [15] NODE="Object_15" → MESH="Object_5"
+    [17] NODE="Object_17" → MESH="Object_6"
+    [19] NODE="Object_19" → MESH="Object_7"
+    [21] NODE="Object_21" → MESH="Object_8"
+    [23] NODE="Object_23" → MESH="Object_9"
+    [26] NODE="Object_26" → MESH="Object_10"
+    [28] NODE="Object_28" → MESH="Object_11"
+    [30] NODE="Object_30" → MESH="Object_12"
+    [32] NODE="Object_32" → MESH="Object_13"
+    [34] NODE="Object_34" → MESH="Object_14"
+    [36] NODE="Object_36" → MESH="Object_15"
+    [38] NODE="Object_38" → MESH="Object_16"
+    [40] NODE="Object_40" → MESH="Object_17"
+    [42] NODE="Object_42" → MESH="Object_18"
+    [44] NODE="Object_44" → MESH="Object_19"
+    [46] NODE="Object_46" → MESH="Object_20"
+    [48] NODE="Object_48" → MESH="Object_21"
+    [50] NODE="Object_50" → MESH="Object_22"
+    [52] NODE="Object_52" → MESH="Object_23"
+    [54] NODE="Object_54" → MESH="Object_24"
+    [56] NODE="Object_56" → MESH="Object_25"
+    [58] NODE="Object_58" → MESH="Object_26"
+    [60] NODE="Object_60" → MESH="Object_27"
+    [62] NODE="Object_62" → MESH="Object_28"
+    [64] NODE="Object_64" → MESH="Object_29"
+    [66] NODE="Object_66" → MESH="Object_30"
+    [68] NODE="Object_68" → MESH="Object_31"
+    [70] NODE="Object_70" → MESH="Object_32"
+    [72] NODE="Object_72" → MESH="Object_33"
+    [74] NODE="Object_74" → MESH="Object_34"
+    [76] NODE="Object_76" → MESH="Object_35"
+    [78] NODE="Object_78" → MESH="Object_36"
+    [80] NODE="Object_80" → MESH="Object_37"
+    [82] NODE="Object_82" → MESH="Object_38"
+    [84] NODE="Object_84" → MESH="Object_39"
+    [86] NODE="Object_86" → MESH="Object_40"
+    [91] NODE="Object_91" → MESH="Object_41"
+    [94] NODE="Object_94" → MESH="Object_42"
+    [96] NODE="Object_96" → MESH="Object_43"
+    [100] NODE="Object_100" → MESH="Object_44"
+    [103] NODE="Object_103" → MESH="Object_45"
+    [105] NODE="Object_105" → MESH="Object_46"
+    [107] NODE="Object_107" → MESH="Object_47"
+    [109] NODE="Object_109" → MESH="Object_48"
+    [114] NODE="Object_114" → MESH="Object_49"
+    [117] NODE="Object_117" → MESH="Object_50"
+    [119] NODE="Object_119" → MESH="Object_51"
+    [123] NODE="Object_123" → MESH="Object_52"
+    [126] NODE="Object_126" → MESH="Object_53"
+    [128] NODE="Object_128" → MESH="Object_54"
+    [130] NODE="Object_130" → MESH="Object_55"
+    [132] NODE="Object_132" → MESH="Object_56"
+    [137] NODE="Object_137" → MESH="Object_57"
+    [141] NODE="Object_141" → MESH="Object_58"
+    [144] NODE="Object_144" → MESH="Object_59"
+    [146] NODE="Object_146" → MESH="Object_60"
+    [148] NODE="Object_148" → MESH="Object_61"
+    [150] NODE="Object_150" → MESH="Object_62"
+    [153] NODE="Object_153" → MESH="Object_63"
+    [156] NODE="Object_156" → MESH="Object_64"
+    [159] NODE="Object_159" → MESH="Object_65"
+    [162] NODE="Object_162" → MESH="Object_66"
+    [166] NODE="Object_166" → MESH="Object_67"
+    [170] NODE="Object_170" → MESH="Object_68"
+    [174] NODE="Object_174" → MESH="Object_69"
+    [178] NODE="Object_178" → MESH="Object_70"
+    [183] NODE="Object_183" → MESH="Object_71"
+    [187] NODE="Object_187" → MESH="Object_72"
+    [190] NODE="Object_190" → MESH="Object_73"
+    [192] NODE="Object_192" → MESH="Object_74"
+    [194] NODE="Object_194" → MESH="Object_75"
+    [196] NODE="Object_196" → MESH="Object_76"
+    [198] NODE="Object_198" → MESH="Object_77"
+    [200] NODE="Object_200" → MESH="Object_78"
+    [202] NODE="Object_202" → MESH="Object_79"
+    [207] NODE="Object_207" → MESH="Object_80"
+    [209] NODE="Object_209" → MESH="Object_81"
+    [211] NODE="Object_211" → MESH="Object_82"
+    [213] NODE="Object_213" → MESH="Object_83"
+    [215] NODE="Object_215" → MESH="Object_84"
+    [217] NODE="Object_217" → MESH="Object_85"
+    [219] NODE="Object_219" → MESH="Object_86"
+    [221] NODE="Object_221" → MESH="Object_87"
+    [223] NODE="Object_223" → MESH="Object_88"
+    [225] NODE="Object_225" → MESH="Object_89"
+    [227] NODE="Object_227" → MESH="Object_90"
+    [229] NODE="Object_229" → MESH="Object_91"
+    [231] NODE="Object_231" → MESH="Object_92"
+    [233] NODE="Object_233" → MESH="Object_93"
+    [235] NODE="Object_235" → MESH="Object_94"
+    [237] NODE="Object_237" → MESH="Object_95"
+    [239] NODE="Object_239" → MESH="Object_96"
+    [241] NODE="Object_241" → MESH="Object_97"
+    [243] NODE="Object_243" → MESH="Object_98"
+    [245] NODE="Object_245" → MESH="Object_99"
+    [247] NODE="Object_247" → MESH="Object_100"
+    [249] NODE="Object_249" → MESH="Object_101"
+    [251] NODE="Object_251" → MESH="Object_102"
+    [255] NODE="Object_255" → MESH="Object_103"
+    [257] NODE="Object_257" → MESH="Object_104"
+    [259] NODE="Object_259" → MESH="Object_105"
+    [261] NODE="Object_261" → MESH="Object_106"
+    [263] NODE="Object_263" → MESH="Object_107"
+    [265] NODE="Object_265" → MESH="Object_108"
+    [267] NODE="Object_267" → MESH="Object_109"
+    [269] NODE="Object_269" → MESH="Object_110"
+    [271] NODE="Object_271" → MESH="Object_111"
+    [273] NODE="Object_273" → MESH="Object_112"
+    [275] NODE="Object_275" → MESH="Object_113"
+    [277] NODE="Object_277" → MESH="Object_114"
+    [279] NODE="Object_279" → MESH="Object_115"
+    [281] NODE="Object_281" → MESH="Object_116"
+    [283] NODE="Object_283" → MESH="Object_117"
+    [285] NODE="Object_285" → MESH="Object_118"
+    [287] NODE="Object_287" → MESH="Object_119"
+    [289] NODE="Object_289" → MESH="Object_120"
+    [291] NODE="Object_291" → MESH="Object_121"
+    [294] NODE="Object_294" → MESH="Object_122"
+    [296] NODE="Object_296" → MESH="Object_123"
+    [298] NODE="Object_298" → MESH="Object_124"
+    [300] NODE="Object_300" → MESH="Object_125"
+    [302] NODE="Object_302" → MESH="Object_126"
+    [304] NODE="Object_304" → MESH="Object_127"
+    [306] NODE="Object_306" → MESH="Object_128"
+    [308] NODE="Object_308" → MESH="Object_129"
+    [310] NODE="Object_310" → MESH="Object_130"
+    [312] NODE="Object_312" → MESH="Object_131"
+    [314] NODE="Object_314" → MESH="Object_132"
+    [316] NODE="Object_316" → MESH="Object_133"
+    [318] NODE="Object_318" → MESH="Object_134"
+    [320] NODE="Object_320" → MESH="Object_135"
+    [323] NODE="Object_323" → MESH="Object_136"
+    [325] NODE="Object_325" → MESH="Object_137"
+    [327] NODE="Object_327" → MESH="Object_138"
+    [330] NODE="Object_330" → MESH="Object_139"
+    [332] NODE="Object_332" → MESH="Object_140"
+    [335] NODE="Object_335" → MESH="Object_141"
+    [337] NODE="Object_337" → MESH="Object_142"
+    [339] NODE="Object_339" → MESH="Object_143"
+    [341] NODE="Object_341" → MESH="Object_144"
+    [343] NODE="Object_343" → MESH="Object_145"
+    [345] NODE="Object_345" → MESH="Object_146"
+    [348] NODE="Object_348" → MESH="Object_147"
+    [351] NODE="Object_351" → MESH="Object_148"
+    [353] NODE="Object_353" → MESH="Object_149"
+    [355] NODE="Object_355" → MESH="Object_150"
+    [357] NODE="Object_357" → MESH="Object_151"
+    [359] NODE="Object_359" → MESH="Object_152"
+    [361] NODE="Object_361" → MESH="Object_153"
+    [363] NODE="Object_363" → MESH="Object_154"
+    [365] NODE="Object_365" → MESH="Object_155"
+    [368] NODE="Object_368" → MESH="Object_156"
+    [370] NODE="Object_370" → MESH="Object_157"
+    [373] NODE="Object_373" → MESH="Object_158"
+    [376] NODE="Object_376" → MESH="Object_159"
+    [378] NODE="Object_378" → MESH="Object_160"
+    [380] NODE="Object_380" → MESH="Object_161"
+    [382] NODE="Object_382" → MESH="Object_162"
+    [384] NODE="Object_384" → MESH="Object_163"
+    [386] NODE="Object_386" → MESH="Object_164"
+    [388] NODE="Object_388" → MESH="Object_165"
+    [390] NODE="Object_390" → MESH="Object_166"
+    [392] NODE="Object_392" → MESH="Object_167"
+    [394] NODE="Object_394" → MESH="Object_168"
+    [396] NODE="Object_396" → MESH="Object_169"
+    [398] NODE="Object_398" → MESH="Object_170"
+    [400] NODE="Object_400" → MESH="Object_171"
+    [403] NODE="Object_403" → MESH="Object_172"
+    [405] NODE="Object_405" → MESH="Object_173"
+
+  MATERIALS (45):
+    [0] "pack_leds" [HAS_TEXTURE]  metal=0 rough=0.9
+    [1] "CAMERA_TOP" [HAS_TEXTURE]  metal=0 rough=0.8
+    [2] "ledv" [HAS_TEXTURE]  metal=0 rough=0.9
+    [3] "cockpit_legs_support" [HAS_TEXTURE]  metal=default rough=default
+    [4] "gp21_cockpit_details" [HAS_TEXTURE]  metal=default rough=default
+    [5] "gp21_cockpit_metal" [HAS_TEXTURE]  metal=default rough=default
+    [6] "cables_black" [HAS_TEXTURE]  metal=0 rough=0.8
+    [7] "plastic_interior" [HAS_TEXTURE]  metal=0 rough=0.9
+    [8] "chrome" [HAS_TEXTURE]  metal=0 rough=0.05
+    [9] "cables_red" [HAS_TEXTURE]  metal=0 rough=0.8
+    [10] "carbon_cockpit" [HAS_TEXTURE]  metal=0 rough=0.6
+    [11] "Seatbelt_Details" [HAS_TEXTURE]  metal=0 rough=0.8
+    [12] "INT_Details_Alu" [HAS_TEXTURE]  metal=0 rough=0.56
+    [13] "Seatbelt" [HAS_TEXTURE]  metal=0 rough=0.9
+    [14] "INT_Decals" [HAS_TEXTURE]  metal=0 rough=0.4
+    [15] "baked_INT_OCC_Carbon3" [HAS_TEXTURE]  metal=0 rough=0.9
+    [16] "cpit_in_carbon" [HAS_TEXTURE]  metal=0 rough=0.55
+    [17] "INT_Details_Metal" [HAS_TEXTURE]  metal=0 rough=0.56
+    [18] "brakes_in" [HAS_TEXTURE]  metal=default rough=default
+    [19] "SUSPENSIONS" [HAS_TEXTURE]  metal=default rough=default
+    [20] "STICKERS" [HAS_TEXTURE]  metal=0 rough=0.2
+    [21] "FRONT_RIMS" [HAS_TEXTURE]  metal=default rough=default
+    [22] "FLASKS" [HAS_TEXTURE]  metal=default rough=default
+    [23] "baked_FIX_ROUE" [HAS_TEXTURE]  metal=default rough=default
+    [24] "TIRE_SIDES" [HAS_TEXTURE]  metal=0 rough=0.67
+    [25] "TIRE_TREAD" [HAS_TEXTURE]  metal=0 rough=0.67
+    [26] "REAR_RIMS" [HAS_TEXTURE]  metal=default rough=default
+    [27] "CAMERAS" [HAS_TEXTURE]  metal=default rough=default
+    [28] "GLASS" [HAS_TEXTURE]  metal=0 rough=0.9
+    [29] "avance" [HAS_TEXTURE]  metal=0 rough=0.05
+    [30] "DRSON" [HAS_TEXTURE]  metal=0 rough=0.99
+    [31] "12_-_Car_Paint" [HAS_TEXTURE]  metal=0 rough=0.05
+    [32] "INT_Steer_Decals_Alpha" [HAS_TEXTURE]  metal=0 rough=0.05
+    [33] "Details" [HAS_TEXTURE]  metal=0 rough=0.4
+    [34] "material" [HAS_TEXTURE]  metal=0 rough=0.8
+    [35] "stickers_wheel" [HAS_TEXTURE]  metal=0 rough=0.05
+    [36] "Mesh_1750.rip" [HAS_TEXTURE]  metal=0 rough=0.8
+    [37] "Mesh_1754.rip" [HAS_TEXTURE]  metal=0 rough=0.99
+    [38] "BLACK" [HAS_TEXTURE]  metal=0 rough=0.2
+    [39] "sw_decals" [HAS_TEXTURE]  metal=0 rough=0.05
+    [40] "tube" [HAS_TEXTURE]  metal=0 rough=0.9
+    [41] "GEARBOX" [HAS_TEXTURE]  metal=default rough=default
+    [42] "EXHAUST" [HAS_TEXTURE]  metal=0 rough=0.65
+    [43] "BODY" [HAS_TEXTURE]  metal=default rough=default
+    [44] "mirror_placement" [HAS_TEXTURE]  metal=0 rough=0.9
+
+======================================================================
+  Ferrari SF-24
+======================================================================
+
+  MESHES (229):
+    [0] Object_0
+    [1] Object_1
+    [2] Object_2
+    [3] Object_3
+    [4] Object_4
+    [5] Object_5
+    [6] Object_6
+    [7] Object_7
+    [8] Object_8
+    [9] Object_9
+    [10] Object_10
+    [11] Object_11
+    [12] Object_12
+    [13] Object_13
+    [14] Object_14
+    [15] Object_15
+    [16] Object_16
+    [17] Object_17
+    [18] Object_18
+    [19] Object_19
+    [20] Object_20
+    [21] Object_21
+    [22] Object_22
+    [23] Object_23
+    [24] Object_24
+    [25] Object_25
+    [26] Object_26
+    [27] Object_27
+    [28] Object_28
+    [29] Object_29
+    [30] Object_30
+    [31] Object_31
+    [32] Object_32
+    [33] Object_33
+    [34] Object_34
+    [35] Object_35
+    [36] Object_36
+    [37] Object_37
+    [38] Object_38
+    [39] Object_39
+    [40] Object_40
+    [41] Object_41
+    [42] Object_42
+    [43] Object_43
+    [44] Object_44
+    [45] Object_45
+    [46] Object_46
+    [47] Object_47
+    [48] Object_48
+    [49] Object_49
+    [50] Object_50
+    [51] Object_51
+    [52] Object_52
+    [53] Object_53
+    [54] Object_54
+    [55] Object_55
+    [56] Object_56
+    [57] Object_57
+    [58] Object_58
+    [59] Object_59
+    [60] Object_60
+    [61] Object_61
+    [62] Object_62
+    [63] Object_63
+    [64] Object_64
+    [65] Object_65
+    [66] Object_66
+    [67] Object_67
+    [68] Object_68
+    [69] Object_69
+    [70] Object_70
+    [71] Object_71
+    [72] Object_72
+    [73] Object_73
+    [74] Object_74
+    [75] Object_75
+    [76] Object_76
+    [77] Object_77
+    [78] Object_78
+    [79] Object_79
+    [80] Object_80
+    [81] Object_81
+    [82] Object_82
+    [83] Object_83
+    [84] Object_84
+    [85] Object_85
+    [86] Object_86
+    [87] Object_87
+    [88] Object_88
+    [89] Object_89
+    [90] Object_90
+    [91] Object_91
+    [92] Object_92
+    [93] Object_93
+    [94] Object_94
+    [95] Object_95
+    [96] Object_96
+    [97] Object_97
+    [98] Object_98
+    [99] Object_99
+    [100] Object_100
+    [101] Object_101
+    [102] Object_102
+    [103] Object_103
+    [104] Object_104
+    [105] Object_105
+    [106] Object_106
+    [107] Object_107
+    [108] Object_108
+    [109] Object_109
+    [110] Object_110
+    [111] Object_111
+    [112] Object_112
+    [113] Object_113
+    [114] Object_114
+    [115] Object_115
+    [116] Object_116
+    [117] Object_117
+    [118] Object_118
+    [119] Object_119
+    [120] Object_120
+    [121] Object_121
+    [122] Object_122
+    [123] Object_123
+    [124] Object_124
+    [125] Object_125
+    [126] Object_126
+    [127] Object_127
+    [128] Object_128
+    [129] Object_129
+    [130] Object_130
+    [131] Object_131
+    [132] Object_132
+    [133] Object_133
+    [134] Object_134
+    [135] Object_135
+    [136] Object_136
+    [137] Object_137
+    [138] Object_138
+    [139] Object_139
+    [140] Object_140
+    [141] Object_141
+    [142] Object_142
+    [143] Object_143
+    [144] Object_144
+    [145] Object_145
+    [146] Object_146
+    [147] Object_147
+    [148] Object_148
+    [149] Object_149
+    [150] Object_150
+    [151] Object_151
+    [152] Object_152
+    [153] Object_153
+    [154] Object_154
+    [155] Object_155
+    [156] Object_156
+    [157] Object_157
+    [158] Object_158
+    [159] Object_159
+    [160] Object_160
+    [161] Object_161
+    [162] Object_162
+    [163] Object_163
+    [164] Object_164
+    [165] Object_165
+    [166] Object_166
+    [167] Object_167
+    [168] Object_168
+    [169] Object_169
+    [170] Object_170
+    [171] Object_171
+    [172] Object_172
+    [173] Object_173
+    [174] Object_174
+    [175] Object_175
+    [176] Object_176
+    [177] Object_177
+    [178] Object_178
+    [179] Object_179
+    [180] Object_180
+    [181] Object_181
+    [182] Object_182
+    [183] Object_183
+    [184] Object_184
+    [185] Object_185
+    [186] Object_186
+    [187] Object_187
+    [188] Object_188
+    [189] Object_189
+    [190] Object_190
+    [191] Object_191
+    [192] Object_192
+    [193] Object_193
+    [194] Object_194
+    [195] Object_195
+    [196] Object_196
+    [197] Object_197
+    [198] Object_198
+    [199] Object_199
+    [200] Object_200
+    [201] Object_201
+    [202] Object_202
+    [203] Object_203
+    [204] Object_204
+    [205] Object_205
+    [206] Object_206
+    [207] Object_207
+    [208] Object_208
+    [209] Object_209
+    [210] Object_210
+    [211] Object_211
+    [212] Object_212
+    [213] Object_213
+    [214] Object_214
+    [215] Object_215
+    [216] Object_216
+    [217] Object_217
+    [218] Object_218
+    [219] Object_219
+    [220] Object_220
+    [221] Object_221
+    [222] Object_222
+    [223] Object_223
+    [224] Object_224
+    [225] Object_225
+    [226] Object_226
+    [227] Object_227
+    [228] Object_228
+
+  NODES (552):
+    [5] NODE="Object_5" → MESH="Object_0"
+    [7] NODE="Object_7" → MESH="Object_1"
+    [9] NODE="Object_9" → MESH="Object_2"
+    [11] NODE="Object_11" → MESH="Object_3"
+    [14] NODE="Object_14" → MESH="Object_4"
+    [16] NODE="Object_16" → MESH="Object_5"
+    [18] NODE="Object_18" → MESH="Object_6"
+    [20] NODE="Object_20" → MESH="Object_7"
+    [23] NODE="Object_23" → MESH="Object_8"
+    [25] NODE="Object_25" → MESH="Object_9"
+    [28] NODE="Object_28" → MESH="Object_10"
+    [30] NODE="Object_30" → MESH="Object_11"
+    [34] NODE="Object_34" → MESH="Object_12"
+    [36] NODE="Object_36" → MESH="Object_13"
+    [39] NODE="Object_39" → MESH="Object_14"
+    [41] NODE="Object_41" → MESH="Object_15"
+    [44] NODE="Object_44" → MESH="Object_16"
+    [46] NODE="Object_46" → MESH="Object_17"
+    [48] NODE="Object_48" → MESH="Object_18"
+    [51] NODE="Object_51" → MESH="Object_19"
+    [53] NODE="Object_53" → MESH="Object_20"
+    [56] NODE="Object_56" → MESH="Object_21"
+    [58] NODE="Object_58" → MESH="Object_22"
+    [62] NODE="Object_62" → MESH="Object_23"
+    [68] NODE="Object_68" → MESH="Object_24"
+    [70] NODE="Object_70" → MESH="Object_25"
+    [72] NODE="Object_72" → MESH="Object_26"
+    [75] NODE="Object_75" → MESH="Object_27"
+    [77] NODE="Object_77" → MESH="Object_28"
+    [80] NODE="Object_80" → MESH="Object_29"
+    [82] NODE="Object_82" → MESH="Object_30"
+    [85] NODE="Object_85" → MESH="Object_31"
+    [87] NODE="Object_87" → MESH="Object_32"
+    [89] NODE="Object_89" → MESH="Object_33"
+    [92] NODE="Object_92" → MESH="Object_34"
+    [94] NODE="Object_94" → MESH="Object_35"
+    [96] NODE="Object_96" → MESH="Object_36"
+    [98] NODE="Object_98" → MESH="Object_37"
+    [101] NODE="Object_101" → MESH="Object_38"
+    [103] NODE="Object_103" → MESH="Object_39"
+    [105] NODE="Object_105" → MESH="Object_40"
+    [108] NODE="Object_108" → MESH="Object_41"
+    [111] NODE="Object_111" → MESH="Object_42"
+    [113] NODE="Object_113" → MESH="Object_43"
+    [115] NODE="Object_115" → MESH="Object_44"
+    [117] NODE="Object_117" → MESH="Object_45"
+    [120] NODE="Object_120" → MESH="Object_46"
+    [123] NODE="Object_123" → MESH="Object_47"
+    [126] NODE="Object_126" → MESH="Object_48"
+    [128] NODE="Object_128" → MESH="Object_49"
+    [130] NODE="Object_130" → MESH="Object_50"
+    [132] NODE="Object_132" → MESH="Object_51"
+    [134] NODE="Object_134" → MESH="Object_52"
+    [137] NODE="Object_137" → MESH="Object_53"
+    [139] NODE="Object_139" → MESH="Object_54"
+    [141] NODE="Object_141" → MESH="Object_55"
+    [144] NODE="Object_144" → MESH="Object_56"
+    [146] NODE="Object_146" → MESH="Object_57"
+    [148] NODE="Object_148" → MESH="Object_58"
+    [150] NODE="Object_150" → MESH="Object_59"
+    [153] NODE="Object_153" → MESH="Object_60"
+    [156] NODE="Object_156" → MESH="Object_61"
+    [158] NODE="Object_158" → MESH="Object_62"
+    [161] NODE="Object_161" → MESH="Object_63"
+    [163] NODE="Object_163" → MESH="Object_64"
+    [165] NODE="Object_165" → MESH="Object_65"
+    [168] NODE="Object_168" → MESH="Object_66"
+    [170] NODE="Object_170" → MESH="Object_67"
+    [172] NODE="Object_172" → MESH="Object_68"
+    [175] NODE="Object_175" → MESH="Object_69"
+    [177] NODE="Object_177" → MESH="Object_70"
+    [179] NODE="Object_179" → MESH="Object_71"
+    [182] NODE="Object_182" → MESH="Object_72"
+    [184] NODE="Object_184" → MESH="Object_73"
+    [187] NODE="Object_187" → MESH="Object_74"
+    [189] NODE="Object_189" → MESH="Object_75"
+    [191] NODE="Object_191" → MESH="Object_76"
+    [193] NODE="Object_193" → MESH="Object_77"
+    [197] NODE="Object_197" → MESH="Object_78"
+    [203] NODE="Object_203" → MESH="Object_79"
+    [205] NODE="Object_205" → MESH="Object_80"
+    [207] NODE="Object_207" → MESH="Object_81"
+    [210] NODE="Object_210" → MESH="Object_82"
+    [212] NODE="Object_212" → MESH="Object_83"
+    [215] NODE="Object_215" → MESH="Object_84"
+    [217] NODE="Object_217" → MESH="Object_85"
+    [219] NODE="Object_219" → MESH="Object_86"
+    [222] NODE="Object_222" → MESH="Object_87"
+    [224] NODE="Object_224" → MESH="Object_88"
+    [227] NODE="Object_227" → MESH="Object_89"
+    [229] NODE="Object_229" → MESH="Object_90"
+    [231] NODE="Object_231" → MESH="Object_91"
+    [234] NODE="Object_234" → MESH="Object_92"
+    [236] NODE="Object_236" → MESH="Object_93"
+    [238] NODE="Object_238" → MESH="Object_94"
+    [242] NODE="Object_242" → MESH="Object_95"
+    [244] NODE="Object_244" → MESH="Object_96"
+    [246] NODE="Object_246" → MESH="Object_97"
+    [249] NODE="Object_249" → MESH="Object_98"
+    [253] NODE="Object_253" → MESH="Object_99"
+    [255] NODE="Object_255" → MESH="Object_100"
+    [257] NODE="Object_257" → MESH="Object_101"
+    [260] NODE="Object_260" → MESH="Object_102"
+    [262] NODE="Object_262" → MESH="Object_103"
+    [264] NODE="Object_264" → MESH="Object_104"
+    [267] NODE="Object_267" → MESH="Object_105"
+    [269] NODE="Object_269" → MESH="Object_106"
+    [271] NODE="Object_271" → MESH="Object_107"
+    [273] NODE="Object_273" → MESH="Object_108"
+    [275] NODE="Object_275" → MESH="Object_109"
+    [278] NODE="Object_278" → MESH="Object_110"
+    [280] NODE="Object_280" → MESH="Object_111"
+    [282] NODE="Object_282" → MESH="Object_112"
+    [288] NODE="Object_288" → MESH="Object_113"
+    [290] NODE="Object_290" → MESH="Object_114"
+    [293] NODE="Object_293" → MESH="Object_115"
+    [295] NODE="Object_295" → MESH="Object_116"
+    [298] NODE="Object_298" → MESH="Object_117"
+    [300] NODE="Object_300" → MESH="Object_118"
+    [302] NODE="Object_302" → MESH="Object_119"
+    [307] NODE="Object_307" → MESH="Object_120"
+    [309] NODE="Object_309" → MESH="Object_121"
+    [311] NODE="Object_311" → MESH="Object_122"
+    [314] NODE="Object_314" → MESH="Object_123"
+    [316] NODE="Object_316" → MESH="Object_124"
+    [319] NODE="Object_319" → MESH="Object_125"
+    [322] NODE="Object_322" → MESH="Object_126"
+    [324] NODE="Object_324" → MESH="Object_127"
+    [327] NODE="Object_327" → MESH="Object_128"
+    [329] NODE="Object_329" → MESH="Object_129"
+    [331] NODE="Object_331" → MESH="Object_130"
+    [334] NODE="Object_334" → MESH="Object_131"
+    [336] NODE="Object_336" → MESH="Object_132"
+    [339] NODE="Object_339" → MESH="Object_133"
+    [341] NODE="Object_341" → MESH="Object_134"
+    [344] NODE="Object_344" → MESH="Object_135"
+    [346] NODE="Object_346" → MESH="Object_136"
+    [348] NODE="Object_348" → MESH="Object_137"
+    [351] NODE="Object_351" → MESH="Object_138"
+    [354] NODE="Object_354" → MESH="Object_139"
+    [356] NODE="Object_356" → MESH="Object_140"
+    [359] NODE="Object_359" → MESH="Object_141"
+    [361] NODE="Object_361" → MESH="Object_142"
+    [363] NODE="Object_363" → MESH="Object_143"
+    [365] NODE="Object_365" → MESH="Object_144"
+    [367] NODE="Object_367" → MESH="Object_145"
+    [369] NODE="Object_369" → MESH="Object_146"
+    [371] NODE="Object_371" → MESH="Object_147"
+    [373] NODE="Object_373" → MESH="Object_148"
+    [376] NODE="Object_376" → MESH="Object_149"
+    [378] NODE="Object_378" → MESH="Object_150"
+    [381] NODE="Object_381" → MESH="Object_151"
+    [383] NODE="Object_383" → MESH="Object_152"
+    [385] NODE="Object_385" → MESH="Object_153"
+    [389] NODE="Object_389" → MESH="Object_154"
+    [392] NODE="Object_392" → MESH="Object_155"
+    [394] NODE="Object_394" → MESH="Object_156"
+    [396] NODE="Object_396" → MESH="Object_157"
+    [399] NODE="Object_399" → MESH="Object_158"
+    [401] NODE="Object_401" → MESH="Object_159"
+    [403] NODE="Object_403" → MESH="Object_160"
+    [405] NODE="Object_405" → MESH="Object_161"
+    [407] NODE="Object_407" → MESH="Object_162"
+    [409] NODE="Object_409" → MESH="Object_163"
+    [411] NODE="Object_411" → MESH="Object_164"
+    [413] NODE="Object_413" → MESH="Object_165"
+    [415] NODE="Object_415" → MESH="Object_166"
+    [417] NODE="Object_417" → MESH="Object_167"
+    [419] NODE="Object_419" → MESH="Object_168"
+    [421] NODE="Object_421" → MESH="Object_169"
+    [423] NODE="Object_423" → MESH="Object_170"
+    [425] NODE="Object_425" → MESH="Object_171"
+    [427] NODE="Object_427" → MESH="Object_172"
+    [429] NODE="Object_429" → MESH="Object_173"
+    [431] NODE="Object_431" → MESH="Object_174"
+    [433] NODE="Object_433" → MESH="Object_175"
+    [435] NODE="Object_435" → MESH="Object_176"
+    [437] NODE="Object_437" → MESH="Object_177"
+    [439] NODE="Object_439" → MESH="Object_178"
+    [441] NODE="Object_441" → MESH="Object_179"
+    [443] NODE="Object_443" → MESH="Object_180"
+    [445] NODE="Object_445" → MESH="Object_181"
+    [447] NODE="Object_447" → MESH="Object_182"
+    [449] NODE="Object_449" → MESH="Object_183"
+    [451] NODE="Object_451" → MESH="Object_184"
+    [453] NODE="Object_453" → MESH="Object_185"
+    [455] NODE="Object_455" → MESH="Object_186"
+    [457] NODE="Object_457" → MESH="Object_187"
+    [459] NODE="Object_459" → MESH="Object_188"
+    [461] NODE="Object_461" → MESH="Object_189"
+    [463] NODE="Object_463" → MESH="Object_190"
+    [465] NODE="Object_465" → MESH="Object_191"
+    [467] NODE="Object_467" → MESH="Object_192"
+    [469] NODE="Object_469" → MESH="Object_193"
+    [471] NODE="Object_471" → MESH="Object_194"
+    [473] NODE="Object_473" → MESH="Object_195"
+    [475] NODE="Object_475" → MESH="Object_196"
+    [477] NODE="Object_477" → MESH="Object_197"
+    [479] NODE="Object_479" → MESH="Object_198"
+    [481] NODE="Object_481" → MESH="Object_199"
+    [483] NODE="Object_483" → MESH="Object_200"
+    [485] NODE="Object_485" → MESH="Object_201"
+    [487] NODE="Object_487" → MESH="Object_202"
+    [489] NODE="Object_489" → MESH="Object_203"
+    [491] NODE="Object_491" → MESH="Object_204"
+    [493] NODE="Object_493" → MESH="Object_205"
+    [496] NODE="Object_496" → MESH="Object_206"
+    [498] NODE="Object_498" → MESH="Object_207"
+    [500] NODE="Object_500" → MESH="Object_208"
+    [502] NODE="Object_502" → MESH="Object_209"
+    [504] NODE="Object_504" → MESH="Object_210"
+    [507] NODE="Object_507" → MESH="Object_211"
+    [509] NODE="Object_509" → MESH="Object_212"
+    [511] NODE="Object_511" → MESH="Object_213"
+    [513] NODE="Object_513" → MESH="Object_214"
+    [515] NODE="Object_515" → MESH="Object_215"
+    [517] NODE="Object_517" → MESH="Object_216"
+    [523] NODE="Object_523" → MESH="Object_217"
+    [525] NODE="Object_525" → MESH="Object_218"
+    [528] NODE="Object_528" → MESH="Object_219"
+    [530] NODE="Object_530" → MESH="Object_220"
+    [533] NODE="Object_533" → MESH="Object_221"
+    [535] NODE="Object_535" → MESH="Object_222"
+    [537] NODE="Object_537" → MESH="Object_223"
+    [542] NODE="Object_542" → MESH="Object_224"
+    [544] NODE="Object_544" → MESH="Object_225"
+    [546] NODE="Object_546" → MESH="Object_226"
+    [549] NODE="Object_549" → MESH="Object_227"
+    [551] NODE="Object_551" → MESH="Object_228"
+
+  MATERIALS (29):
+    [0] "FERRARI_PAINT_DECAL" [HAS_TEXTURE]  metal=0 rough=0
+    [1] "FERRARI_CARBON1_DECAL" [HAS_TEXTURE]  metal=0 rough=0.05
+    [2] "FERRARI_CARBON2_DECAL" [HAS_TEXTURE]  metal=0 rough=0.05
+    [3] "FERRARI_CARBON1" [HAS_TEXTURE]  metal=default rough=default
+    [4] "FERRARI_PAINT" [HAS_TEXTURE]  metal=0 rough=0
+    [5] "GENERICS2" [HAS_TEXTURE]  metal=default rough=default
+    [6] "FERRARI_DETAIL" [HAS_TEXTURE]  metal=0 rough=0.4
+    [7] "FERRARI_CARBON3" [HAS_TEXTURE]  metal=default rough=default
+    [8] "FERRARI_WHEEL_HUB" [HAS_TEXTURE]  metal=default rough=default
+    [9] "DISCS" [HAS_TEXTURE]  metal=0 rough=0.05
+    [10] "TIRE_SIDES" [HAS_TEXTURE]  metal=0 rough=0.05
+    [11] "TIRE_TREAD" [HAS_TEXTURE]  metal=0 rough=0.77
+    [12] "FERRARI_CARBON2" [HAS_TEXTURE]  metal=default rough=default
+    [13] "REAR_LIGHT" [HAS_TEXTURE]  metal=0 rough=0.2
+    [14] "FERRARI_MIRROR_LEFT" [HAS_TEXTURE]  metal=0 rough=0.9
+    [15] "FERRARI_PAINT_ADD_DECAL" [HAS_TEXTURE]  metal=0 rough=0.5
+    [16] "FERRARI_MIRROR_RIGHT" [HAS_TEXTURE]  metal=0 rough=0.9
+    [17] "EXT_Decals_Lights" [HAS_TEXTURE]  metal=0 rough=0.05
+    [18] "FERRARI_CARBON4_DECAL" [HAS_TEXTURE]  metal=0 rough=0.05
+    [19] "FERRARI_NUMBER_16_DECAL" [HAS_TEXTURE]  metal=0 rough=0.05
+    [20] "FERRARI_STEERINGWHEEL_DECAL" [HAS_TEXTURE]  metal=0 rough=0.05
+    [21] "material" [HAS_TEXTURE]  metal=0 rough=0.05
+    [22] "ERS_LEDS" [HAS_TEXTURE]  metal=0 rough=0.05
+    [23] "SW_DECALS" [HAS_TEXTURE]  metal=0 rough=0.05
+    [24] "FERRARI_CARBON4" [HAS_TEXTURE]  metal=default rough=default
+    [25] "FERRARI_STEERINGWHEEL" [HAS_TEXTURE]  metal=default rough=default
+    [26] "GENERIC_LCD" [HAS_TEXTURE]  metal=0 rough=0.05
+    [27] "VEHICLE_REVS_TYPE2" [HAS_TEXTURE]  metal=0 rough=0.99
+    [28] "FERRARI_CARBON3_DECAL" [HAS_TEXTURE]  metal=0 rough=0.05
+
+======================================================================
+  Mercedes W15
+======================================================================
+
+  MESHES (74):
+    [0] Cube.001
+    [1] pirelli.001
+    [2] pirelli.003
+    [3] Cylinder
+    [4] Cube
+    [5] Cube.002
+    [6] Cube.003
+    [7] Cube.004
+    [8] Cube.005
+    [9] Cube.007
+    [10] Cube.006
+    [11] Cube.011
+    [12] Cube.008
+    [13] pirelli.002
+    [14] pirelli.004
+    [15] Cylinder.001
+    [16] Cube.009
+    [17] Cube.010
+    [18] Cube.012
+    [19] Cube.014
+    [20] Cylinder.002
+    [21] Cube.013
+    [22] Cylinder.003
+    [23] Cylinder.004
+    [24] Cube.015
+    [25] Cube.016
+    [26] Cube.017
+    [27] Cube.018
+    [28] Cube.020
+    [29] Cube.021
+    [30] Cylinder.005
+    [31] Cylinder.011
+    [32] Cube.031
+    [33] Cube.062
+    [34] amg logo
+    [35] iwc_sponsor (1)
+    [36] iwc_sponsor (1).001
+    [37] INEOS (1)
+    [38] INEOS (1).001
+    [39] amd_png
+    [40] amg logo.002
+    [41] amd_png.001
+    [42] petronas_png
+    [43] teamviewer
+    [44] petronas_png.002
+    [45] teamviewer.001
+    [46] teamviewer.002
+    [47] teamviewer.003
+    [48] 44_lewis
+    [49] 44_lewis.001
+    [50] 44_lewis.002
+    [51] sndg_bw (1)
+    [52] sndg_bw (1).001
+    [53] petronas_png.001
+    [54] Cylinder.006
+    [55] pirelli
+    [56] akkodis
+    [57] Mercedes-Logo
+    [58] Mercedes-Logo.001
+    [59] petronas_logo
+    [60] sndg_bw (1).002
+    [61] sndg_bw (1).003
+    [62] stynium
+    [63] crowdstrike
+    [64] crowdstrike.001
+    [65] crowdstrike.002
+    [66] teamviewer.004
+    [67] teamviewer.005
+    [68] pirelli.005
+    [69] pirelli.006
+    [70] Cylinder.007
+    [71] pirelli.007
+    [72] pirelli.008
+    [73] Cylinder.008
+
+  NODES (78):
+    [3] NODE="Cube" → MESH="Cube.001"
+    [4] NODE="pirelli.001" → MESH="pirelli.001"
+    [5] NODE="pirelli.003" → MESH="pirelli.003"
+    [6] NODE="FL" → MESH="Cylinder"
+    [7] NODE="Cube.001" → MESH="Cube"
+    [8] NODE="Cube.002" → MESH="Cube.002"
+    [9] NODE="Cube.003" → MESH="Cube.003"
+    [10] NODE="Cube.004" → MESH="Cube.004"
+    [11] NODE="Cube.005" → MESH="Cube.005"
+    [12] NODE="Cube.006" → MESH="Cube.007"
+    [13] NODE="Cube.007" → MESH="Cube.006"
+    [14] NODE="Cube.009" → MESH="Cube.011"
+    [15] NODE="Cube.008" → MESH="Cube.008"
+    [16] NODE="pirelli.002" → MESH="pirelli.002"
+    [17] NODE="pirelli.004" → MESH="pirelli.004"
+    [18] NODE="rear left" → MESH="Cylinder.001"
+    [19] NODE="Cube.010" → MESH="Cube.009"
+    [20] NODE="Cube.011" → MESH="Cube.010"
+    [21] NODE="Cube.012" → MESH="Cube.012"
+    [22] NODE="Cube.014" → MESH="Cube.014"
+    [23] NODE="Cylinder.002" → MESH="Cylinder.002"
+    [24] NODE="steering" → MESH="Cube.013"
+    [25] NODE="Cylinder.003" → MESH="Cylinder.003"
+    [26] NODE="Cylinder.004" → MESH="Cylinder.004"
+    [27] NODE="Cube.013" → MESH="Cube.015"
+    [29] NODE="Cube.015" → MESH="Cube.016"
+    [30] NODE="Cube.016" → MESH="Cube.017"
+    [31] NODE="Cube.017" → MESH="Cube.018"
+    [32] NODE="Cube.019" → MESH="Cube.020"
+    [33] NODE="Cube.018" → MESH="Cube.021"
+    [34] NODE="Cylinder.005" → MESH="Cylinder.005"
+    [35] NODE="Cylinder.011" → MESH="Cylinder.011"
+    [36] NODE="Cube.020" → MESH="Cube.031"
+    [37] NODE="Cube.047" → MESH="Cube.062"
+    [38] NODE="amg logo" → MESH="amg logo"
+    [39] NODE="iwc_sponsor (1)" → MESH="iwc_sponsor (1)"
+    [40] NODE="iwc_sponsor (1).001" → MESH="iwc_sponsor (1).001"
+    [41] NODE="INEOS (1)" → MESH="INEOS (1)"
+    [42] NODE="INEOS (1).001" → MESH="INEOS (1).001"
+    [43] NODE="amd_png" → MESH="amd_png"
+    [44] NODE="amg logo.001" → MESH="amg logo.002"
+    [45] NODE="amd_png.001" → MESH="amd_png.001"
+    [46] NODE="petronas_png" → MESH="petronas_png"
+    [47] NODE="teamviewer" → MESH="teamviewer"
+    [48] NODE="petronas_png.001" → MESH="petronas_png.002"
+    [49] NODE="teamviewer.001" → MESH="teamviewer.001"
+    [50] NODE="teamviewer.002" → MESH="teamviewer.002"
+    [51] NODE="teamviewer.003" → MESH="teamviewer.003"
+    [52] NODE="44_lewis" → MESH="44_lewis"
+    [53] NODE="44_lewis.001" → MESH="44_lewis.001"
+    [54] NODE="44_lewis.002" → MESH="44_lewis.002"
+    [55] NODE="sndg_bw (1)" → MESH="sndg_bw (1)"
+    [56] NODE="sndg_bw (1).001" → MESH="sndg_bw (1).001"
+    [57] NODE="petronas_png.002" → MESH="petronas_png.001"
+    [58] NODE="Cylinder.006" → MESH="Cylinder.006"
+    [59] NODE="pirelli" → MESH="pirelli"
+    [60] NODE="akkodis" → MESH="akkodis"
+    [61] NODE="Mercedes-Logo" → MESH="Mercedes-Logo"
+    [62] NODE="Mercedes-Logo.001" → MESH="Mercedes-Logo.001"
+    [63] NODE="petronas_logo" → MESH="petronas_logo"
+    [64] NODE="sndg_bw (1).002" → MESH="sndg_bw (1).002"
+    [65] NODE="sndg_bw (1).003" → MESH="sndg_bw (1).003"
+    [66] NODE="stynium" → MESH="stynium"
+    [67] NODE="crowdstrike" → MESH="crowdstrike"
+    [68] NODE="crowdstrike.001" → MESH="crowdstrike.001"
+    [69] NODE="crowdstrike.002" → MESH="crowdstrike.002"
+    [70] NODE="teamviewer.004" → MESH="teamviewer.004"
+    [71] NODE="teamviewer.005" → MESH="teamviewer.005"
+    [72] NODE="pirelli.005" → MESH="pirelli.005"
+    [73] NODE="pirelli.006" → MESH="pirelli.006"
+    [74] NODE="FR" → MESH="Cylinder.007"
+    [75] NODE="pirelli.007" → MESH="pirelli.007"
+    [76] NODE="pirelli.008" → MESH="pirelli.008"
+    [77] NODE="rear right" → MESH="Cylinder.008"
+
+  MATERIALS (54):
+    [0] "Material.008" color=#000000  metal=0.8999999761581421 rough=0.5
+    [1] "Material.034" color=#00ffea  metal=0 rough=0.5
+    [2] "pirelli" [HAS_TEXTURE]  metal=0 rough=0.5
+    [3] "Material" color=#000000  metal=0 rough=0.5
+    [4] "Material.001" color=#d2da00  metal=0 rough=0.5
+    [5] "Material.002" color=#000000  metal=0 rough=0.5
+    [6] "Material.003" color=#1e1e1e  metal=0.8595041036605835 rough=0.47272729873657227
+    [7] "Material.004"  metal=default rough=default
+    [8] "Material.006" color=#000000  metal=0.8999999761581421 rough=0.5
+    [9] "Material.007" color=#000000  metal=0.800000011920929 rough=0.5
+    [10] "Material.009" color=#000000  metal=0.800000011920929 rough=0.5
+    [11] "Material.011" color=#050505  metal=0 rough=0.5
+    [12] "Material.010" color=#ffe100  metal=0 rough=0.5
+    [13] "Material.005" color=#3b9274  metal=0 rough=0.5
+    [14] "Material.012" color=#000000  metal=0.800000011920929 rough=0.5
+    [15] "Material.013" color=#cc9000  metal=0 rough=0.5
+    [16] "Material.032" color=#530000  metal=0 rough=0.5
+    [17] "Material.014" color=#000000  metal=0.7958678007125854 rough=0.5
+    [18] "Material.015" color=#080503  metal=0 rough=0.5
+    [19] "Material.021" color=#1b1b1b  metal=0 rough=0.5
+    [20] "Material.017" color=#020202  metal=0 rough=0.5
+    [21] "Material.018" color=#000000  metal=default rough=default
+    [22] "Material.019" color=#838383  metal=0 rough=0.5
+    [23] "Material.020" color=#404040  metal=0 rough=0.5
+    [24] "Material.016" color=#151515  metal=0 rough=0.5
+    [25] "Material.022" color=#000000  metal=default rough=default
+    [26] "Material.023" color=#000000  metal=default rough=default
+    [27] "Material.026" color=#222222  metal=0 rough=0.5
+    [28] "Material.027" color=#4876cc  metal=0 rough=0.5
+    [29] "Material.024" color=#121212  metal=0 rough=0.5
+    [30] "Material.025" color=#cc0100  metal=0 rough=0.5
+    [31] "Material.028" color=#000000  metal=0 rough=0.5
+    [32] "Material.030" color=#000000  metal=0.800000011920929 rough=0.5
+    [33] "Material.029" color=#000000  metal=0 rough=0.5
+    [34] "Material.033" color=#99b500  metal=0 rough=0.5
+    [35] "Material.031" color=#000000  metal=0 rough=0.5
+    [36] "Material.065" color=#1e1e1e  metal=0 rough=0.5
+    [37] "Material.051" color=#030303  metal=0.5185185074806213 rough=0.5
+    [38] "Material.054" color=#000000  metal=default rough=default
+    [39] "Material.155" color=#050505  metal=0 rough=0.5
+    [40] "Material.166"  metal=default rough=default
+    [41] "amg logo" [HAS_TEXTURE]  metal=0 rough=0.5
+    [42] "iwc_sponsor (1)" [HAS_TEXTURE]  metal=0 rough=0.5
+    [43] "INEOS (1)" [HAS_TEXTURE]  metal=0 rough=0.5
+    [44] "amd_png" [HAS_TEXTURE]  metal=0 rough=0.5
+    [45] "petronas_png" [HAS_TEXTURE]  metal=0 rough=0.5
+    [46] "teamviewer" [HAS_TEXTURE]  metal=0 rough=0.5
+    [47] "44_lewis" [HAS_TEXTURE]  metal=0 rough=0.5
+    [48] "sndg_bw (1)" [HAS_TEXTURE]  metal=0 rough=0.5
+    [49] "akkodis" [HAS_TEXTURE]  metal=0 rough=0.5
+    [50] "Mercedes-Logo" [HAS_TEXTURE]  metal=0 rough=0.5
+    [51] "petronas_logo" [HAS_TEXTURE]  metal=0 rough=0.5
+    [52] "stynium" [HAS_TEXTURE]  metal=0 rough=0.5
+    [53] "crowdstrike" [HAS_TEXTURE]  metal=0 rough=0.5
+
+======================================================================
+  McLaren MCL38
+======================================================================
+
+  MESHES (27):
+    [0] Object_0
+    [1] Object_1
+    [2] Object_2
+    [3] Object_3
+    [4] Object_4
+    [5] Object_5
+    [6] Object_6
+    [7] Object_7
+    [8] Object_8
+    [9] Object_9
+    [10] Object_10
+    [11] Object_11
+    [12] Object_12
+    [13] Object_13
+    [14] Object_14
+    [15] Object_15
+    [16] Object_16
+    [17] Object_17
+    [18] Object_18
+    [19] Object_19
+    [20] Object_20
+    [21] Object_21
+    [22] Object_22
+    [23] Object_23
+    [24] Object_24
+    [25] Object_25
+    [26] Object_26
+
+  NODES (39):
+    [4] NODE="Object_4" → MESH="Object_0"
+    [6] NODE="Object_6" → MESH="Object_1"
+    [7] NODE="Object_7" → MESH="Object_2"
+    [9] NODE="Object_9" → MESH="Object_3"
+    [10] NODE="Object_10" → MESH="Object_4"
+    [12] NODE="Object_12" → MESH="Object_5"
+    [13] NODE="Object_13" → MESH="Object_6"
+    [15] NODE="Object_15" → MESH="Object_7"
+    [17] NODE="Object_17" → MESH="Object_8"
+    [19] NODE="Object_19" → MESH="Object_9"
+    [20] NODE="Object_20" → MESH="Object_10"
+    [21] NODE="Object_21" → MESH="Object_11"
+    [22] NODE="Object_22" → MESH="Object_12"
+    [24] NODE="Object_24" → MESH="Object_13"
+    [25] NODE="Object_25" → MESH="Object_14"
+    [26] NODE="Object_26" → MESH="Object_15"
+    [27] NODE="Object_27" → MESH="Object_16"
+    [28] NODE="Object_28" → MESH="Object_17"
+    [29] NODE="Object_29" → MESH="Object_18"
+    [30] NODE="Object_30" → MESH="Object_19"
+    [32] NODE="Object_32" → MESH="Object_20"
+    [33] NODE="Object_33" → MESH="Object_21"
+    [34] NODE="Object_34" → MESH="Object_22"
+    [35] NODE="Object_35" → MESH="Object_23"
+    [36] NODE="Object_36" → MESH="Object_24"
+    [37] NODE="Object_37" → MESH="Object_25"
+    [38] NODE="Object_38" → MESH="Object_26"
+
+  MATERIALS (20):
+    [0] "front_wheel_windlet" [HAS_TEXTURE]  metal=default rough=default
+    [1] "suspensions" [HAS_TEXTURE]  metal=default rough=default
+    [2] "rear_wing" [HAS_TEXTURE]  metal=default rough=default
+    [3] "drs_puller" [HAS_TEXTURE]  metal=default rough=default
+    [4] "front_wing" [HAS_TEXTURE]  metal=default rough=default
+    [5] "front_wing_c" [HAS_TEXTURE]  metal=default rough=default
+    [6] "exthaust" [HAS_TEXTURE]  metal=default rough=default
+    [7] "headrest" [HAS_TEXTURE]  metal=default rough=default
+    [8] "main_body" [HAS_TEXTURE]  metal=default rough=default
+    [9] "mirror" [HAS_TEXTURE]  metal=default rough=default
+    [10] "cam_tbone_misc" [HAS_TEXTURE]  metal=default rough=default
+    [11] "halo" [HAS_TEXTURE]  metal=default rough=default
+    [12] "wheel_screw.001" [HAS_TEXTURE]  metal=default rough=default
+    [13] "wheel_screw" [HAS_TEXTURE]  metal=default rough=default
+    [14] "rear_tire" [HAS_TEXTURE]  metal=default rough=default
+    [15] "wheel_rim" [HAS_TEXTURE]  metal=default rough=default
+    [16] "rear_wheel_cover" [HAS_TEXTURE]  metal=default rough=default
+    [17] "wheel_nut" [HAS_TEXTURE]  metal=default rough=default
+    [18] "front_tire" [HAS_TEXTURE]  metal=default rough=default
+    [19] "front_wheel_cover" [HAS_TEXTURE]  metal=default rough=default
+
+
+DONE!

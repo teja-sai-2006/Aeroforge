@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Model Debug</title>
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.164.1/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.164.1/examples/jsm/"
+    }
+  }
+  </script>
+</head>
+<body style="background:#111;color:#0f0;font:12px monospace;padding:20px">
+  <h2>Model Material Dump</h2>
+  <pre id="output">Loading models...</pre>
+  <script type="module">
+    import * as THREE from 'three';
+    import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+    import { DRACOLoader } from 'three/addons/loaders/DRACOLoader.js';
+    
+    const out = document.getElementById('output');
+    const loader = new GLTFLoader();
+    const draco = new DRACOLoader();
+    draco.setDecoderPath('https://www.gstatic.com/draco/versioned/decoders/1.5.7/');
+    loader.setDRACOLoader(draco);
+    
+    const models = [
+      { name: 'Red Bull RB20', file: '/models/redbull_rb20.glb' },
+      { name: 'Ferrari SF-24', file: '/models/ferrari_sf24.glb' },
+      { name: 'Mercedes W15', file: '/models/mercedes_w15.glb' },
+      { name: 'McLaren MCL38', file: '/models/mclaren_mcl38.glb' },
+    ];
+    
+    let text = '';
+    
+    for (const model of models) {
+      try {
+        const gltf = await new Promise((resolve, reject) => {
+          loader.load(model.file, resolve, null, reject);
+        });
+        
+        text += `\n${'='.repeat(60)}\n${model.name}\n${'='.repeat(60)}\n`;
+        
+        gltf.scene.traverse((child) => {
+          if (child.isMesh) {
+            const mats = Array.isArray(child.material) ? child.material : [child.material];
+            mats.forEach((mat) => {
+              const hex = mat.color ? '#' + mat.color.getHexString() : 'none';
+              const hsl = { h: 0, s: 0, l: 0 };
+              if (mat.color) mat.color.getHSL(hsl);
+              text += `mesh="${child.name}" mat="${mat.name}" color=${hex} s=${hsl.s.toFixed(2)} l=${hsl.l.toFixed(2)}\n`;
+            });
+          }
+        });
+        
+        out.textContent = text + '\n\nLoading next...';
+      } catch (e) {
+        text += `\nERROR loading ${model.name}: ${e.message}\n`;
+      }
+    }
+    
+    out.textContent = text + '\n\nDONE!';
+  </script>
+</body>
+</html>

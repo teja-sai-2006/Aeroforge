@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="AEROFORGE — Where Speed Takes Shape. A premium Formula 1 car configurator and design studio." />
+    <meta name="theme-color" content="#08080c" />
+    <title>AEROFORGE — F1 Design Studio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Rajdhani:wght@300;400;500;600;700&family=Exo+2:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/app.css" />
+    <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.164.1/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.164.1/examples/jsm/"
+      }
+    }
+    </script>
+  </head>
+  <body>
+
+    <!-- Three.js Canvas -->
+    <canvas id="three-canvas"></canvas>
+
+    <!-- Transition Flash (for DNA switching) -->
+    <div class="transition-flash" id="transition-flash"></div>
+
+    <!-- Landing Screen -->
+    <div id="landing-screen">
+      <div class="garage-door" id="garage-door"></div>
+      <div class="landing-content" id="landing-content">
+        <div class="brand-container">
+          <h1 class="brand-logo">AEROFORGE</h1>
+          <div class="brand-separator">———</div>
+          <p class="brand-tagline">Where Speed Takes Shape</p>
+        </div>
+        <button id="enter-btn" disabled>
+          <span class="btn-text">LOADING...</span>
+          <span class="btn-progress" id="btn-progress"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Model Loading Overlay -->
+    <div id="model-loading">
+      <div class="loading-spinner"></div>
+      <span class="loading-text">Loading Model...</span>
+    </div>
+
+    <!-- Configurator UI -->
+    <div id="configurator-ui">
+
+      <!-- Left Sidebar -->
+      <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+          <span class="sidebar-logo">AEROFORGE</span>
+          <span class="sidebar-subtitle">Configurator</span>
+        </div>
+
+        <!-- Primary Color -->
+        <div class="config-section">
+          <h3 class="section-title">Primary Color</h3>
+          <div class="color-picker-row">
+            <input type="color" id="primary-color" class="color-input" value="#1e41ff" />
+            <span class="color-hex" id="primary-hex">#1E41FF</span>
+          </div>
+        </div>
+
+        <!-- Secondary Color -->
+        <div class="config-section">
+          <h3 class="section-title">Secondary Color</h3>
+          <div class="color-picker-row">
+            <input type="color" id="secondary-color" class="color-input" value="#ffc906" />
+            <span class="color-hex" id="secondary-hex">#FFC906</span>
+          </div>
+        </div>
+
+        <!-- Tire Compound -->
+        <div class="config-section" data-focus="tyres">
+          <h3 class="section-title">Tire Compound</h3>
+          <div class="tire-options" id="tire-options">
+            <button class="tire-btn active" data-compound="soft" style="--tire-color: #ff3333">SOFT</button>
+            <button class="tire-btn" data-compound="medium" style="--tire-color: #ffd700">MED</button>
+            <button class="tire-btn" data-compound="hard" style="--tire-color: #ffffff">HARD</button>
+            <button class="tire-btn" data-compound="intermediate" style="--tire-color: #39b54a">INTER</button>
+            <button class="tire-btn" data-compound="wet" style="--tire-color: #2196f3">WET</button>
+          </div>
+        </div>
+
+        <!-- Front Wing -->
+        <div class="config-section" data-focus="front-wing">
+          <h3 class="section-title">Front Wing</h3>
+          <div class="option-group" id="front-wing-options">
+            <button class="option-btn active" data-value="standard">Standard</button>
+            <button class="option-btn" data-value="high-downforce">High Downforce</button>
+            <button class="option-btn" data-value="low-drag">Low Drag</button>
+          </div>
+        </div>
+
+        <!-- Rear Wing -->
+        <div class="config-section" data-focus="rear-wing">
+          <h3 class="section-title">Rear Wing</h3>
+          <div class="option-group" id="rear-wing-options">
+            <button class="option-btn active" data-value="standard">Standard</button>
+            <button class="option-btn" data-value="high-downforce">High Downforce</button>
+            <button class="option-btn" data-value="low-drag">Low Drag</button>
+          </div>
+        </div>
+
+        <!-- Driver Number -->
+        <div class="config-section">
+          <h3 class="section-title">Driver Number</h3>
+          <div class="number-input-row">
+            <button class="num-btn" id="num-minus">−</button>
+            <input type="number" id="driver-number" class="number-input" value="1" min="1" max="99" />
+            <button class="num-btn" id="num-plus">+</button>
+          </div>
+        </div>
+      </aside>
+
+      <!-- DNA Navigation (Up / Down) -->
+      <div class="dna-nav" id="dna-nav">
+        <button class="dna-btn dna-up" id="dna-up" aria-label="Previous car">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="18 15 12 9 6 15"></polyline>
+          </svg>
+        </button>
+        <div class="car-info" id="car-info">
+          <span class="car-team" id="car-team">Oracle Red Bull Racing</span>
+          <span class="car-name" id="car-name">Red Bull RB20</span>
+          <span class="car-index" id="car-index">1 / 4</span>
+        </div>
+        <button class="dna-btn dna-down" id="dna-down" aria-label="Next car">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="6 9 12 15 18 9"></polyline>
+          </svg>
+        </button>
+      </div>
+
+      <!-- FINISH Button -->
+      <button id="finish-btn" class="finish-btn">
+        <span class="finish-icon">🏁</span>
+        <span>FINISH</span>
+      </button>
+
+    </div>
+
+    <!-- Showcase Overlay -->
+    <div id="showcase-overlay">
+      <div class="showcase-panel" id="showcase-panel">
+        <div class="showcase-header">
+          <span class="showcase-logo">AEROFORGE</span>
+          <span class="showcase-subtitle">Build Complete</span>
+        </div>
+
+        <div class="showcase-car-badge">
+          <span class="showcase-team" id="showcase-team">Oracle Red Bull Racing</span>
+          <span class="showcase-name" id="showcase-name">Red Bull RB20</span>
+        </div>
+
+        <div class="showcase-divider"></div>
+
+        <div class="showcase-section">
+          <h4 class="showcase-section-title">Configuration</h4>
+          <div class="showcase-row">
+            <span class="showcase-label">Primary Color</span>
+            <span class="showcase-value"><span class="showcase-swatch" id="showcase-primary-swatch"></span><span id="showcase-primary-val">#1E41FF</span></span>
+          </div>
+          <div class="showcase-row">
+            <span class="showcase-label">Secondary Color</span>
+            <span class="showcase-value"><span class="showcase-swatch" id="showcase-secondary-swatch"></span><span id="showcase-secondary-val">#FFC906</span></span>
+          </div>
+          <div class="showcase-row">
+            <span class="showcase-label">Front Wing</span>
+            <span class="showcase-value" id="showcase-front-wing">Standard</span>
+          </div>
+          <div class="showcase-row">
+            <span class="showcase-label">Rear Wing</span>
+            <span class="showcase-value" id="showcase-rear-wing">Standard</span>
+          </div>
+          <div class="showcase-row">
+            <span class="showcase-label">Tire Compound</span>
+            <span class="showcase-value" id="showcase-tire">Soft</span>
+          </div>
+          <div class="showcase-row">
+            <span class="showcase-label">Driver Number</span>
+            <span class="showcase-value showcase-number" id="showcase-driver-num">#1</span>
+          </div>
+        </div>
+
+        <div class="showcase-divider"></div>
+
+        <div class="showcase-section">
+          <h4 class="showcase-section-title">Specifications</h4>
+          <div class="showcase-row">
+            <span class="showcase-label">Power Unit</span>
+            <span class="showcase-value" id="showcase-pu">Honda RBPT</span>
+          </div>
+          <div class="showcase-row">
+            <span class="showcase-label">Horsepower</span>
+            <span class="showcase-value">1,000+ HP</span>
+          </div>
+          <div class="showcase-row">
+            <span class="showcase-label">Weight</span>
+            <span class="showcase-value">798 kg</span>
+          </div>
+          <div class="showcase-row">
+            <span class="showcase-label">Top Speed</span>
+            <span class="showcase-value">370 km/h</span>
+          </div>
+          <div class="showcase-row">
+            <span class="showcase-label">0-200 km/h</span>
+            <span class="showcase-value">4.6s</span>
+          </div>
+          <div class="showcase-row">
+            <span class="showcase-label">ERS Recovery</span>
+            <span class="showcase-value">120 kW</span>
+          </div>
+        </div>
+
+        <button id="back-to-garage" class="back-btn">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="16" height="16"><polyline points="15 18 9 12 15 6"></polyline></svg>
+          BACK TO GARAGE
+        </button>
+      </div>
+    </div>
+
+    <!-- Debug Panel (toggle with D key) -->
+    <div id="debug-panel">
+      <div class="debug-panel-header">
+        <span class="debug-panel-title">⚙ Material Group Inspector</span>
+        <span class="debug-panel-hint">Press D to close</span>
+      </div>
+      <div id="debug-panel-content"></div>
+    </div>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,314 @@
+
+======================================================================
+  Red Bull RB20 — Node Hierarchy
+======================================================================
+
+  WING-RELATED NODES:
+    [208] "DRS_ON_0_141" parent="ACFLHUD_HR_163" mesh=— children=1  
+    [321] "NOSE_205" parent="GLTF_SceneRootNode" mesh=— children=3  
+    [322] "NOSE.001_202" parent="NOSE_205" mesh=— children=1  
+    [324] "nose_stickers_203" parent="NOSE_205" mesh=— children=1  
+    [328] "RWING_215" parent="GLTF_SceneRootNode" mesh=— children=7  
+    [329] "DRS_206" parent="RWING_215" mesh=— children=1  
+    [331] "drs_tige_207" parent="RWING_215" mesh=— children=1  
+    [333] "FLAP_DRS_210" parent="RWING_215" mesh=— children=2  
+    [334] "FLAP_DRS.001_208" parent="FLAP_DRS_210" mesh=— children=1  
+    [340] "RWING.001_212" parent="RWING_215" mesh=— children=1  
+    [342] "RWING_LED_213" parent="RWING_215" mesh=— children=1  
+    [344] "RWING_LED_CARBON_214" parent="RWING_215" mesh=— children=1  
+
+  SCENE STRUCTURE (top 3 levels):
+    [0] "Sketchfab_model"  (1 children)
+      [1] "root"  (1 children)
+        [2] "GLTF_SceneRootNode"  (43 children)
+          [3] "led_capot_1"  (1 children)
+          [5] "ACFL_CAMERA_11"  (9 children)
+          [24] "CPIT2023_43"  (31 children)
+          [87] "HUB_LF_61"  (2 children)
+          [110] "HUB_RF_79"  (2 children)
+          [133] "HUB_RR_93"  (2 children)
+          [151] "ARM_RR_DOWN_95"  (1 children)
+          [154] "ARM_RR_UP_97"  (1 children)
+          [157] "ARM_LR_DOWN_99"  (1 children)
+          [160] "ARM_LR_UP_101"  (1 children)
+          [163] "ARM_RF_DOWN_104"  (1 children)
+          [167] "ARM_RF_UP_108"  (1 children)
+          [171] "ARM_LF_DOWN_111"  (1 children)
+          [175] "ARM_LF_UP_115"  (1 children)
+          [179] "HUB_LR_133"  (2 children)
+          [197] "LED_GEARS_136"  (1 children)
+          [199] "RAINLEDS_137"  (1 children)
+          [201] "Object059_139"  (1 children)
+          [203] "STEER_HR_195"  (2 children)
+          [309] "GEARBOX_196"  (1 children)
+          [311] "EXHAUST_197"  (1 children)
+          [313] "SIDE_CAM2_198"  (1 children)
+          [315] "PAREBRISE_199"  (1 children)
+          [317] "vis_parebrise_200"  (1 children)
+          [319] "CAMERA_360_201"  (1 children)
+          [321] "NOSE_205"  (3 children)
+          [328] "RWING_215"  (7 children)
+          [346] "RETRO_G_223"  (4 children)
+          [360] "ANTENNE_224"  (1 children)
+          [362] "Object002_225"  (1 children)
+          [364] "Object003_226"  (1 children)
+          [366] "halo_229"  (2 children)
+          [371] "RETRO_D_236"  (4 children)
+          [383] "BODY_ELEMENTS_237"  (1 children)
+          [385] "Object062_238"  (1 children)
+          [387] "BODY_239"  (1 children)
+          [389] "Object077_240"  (1 children)
+          [391] "Object089_241"  (1 children)
+          [393] "CAMERA_361_242"  (1 children)
+          [395] "Object091_243"  (1 children)
+          [397] "aaa_244"  (1 children)
+          [399] "Object083_245"  (1 children)
+          [401] "APPUITETE_248"  (2 children)
+
+======================================================================
+  Ferrari SF-24 — Node Hierarchy
+======================================================================
+
+  WING-RELATED NODES:
+    [12] "camera_wing_9" parent="GLTF_SceneRootNode" mesh=— children=4  
+    [13] "camera_wing_SUB0_5" parent="camera_wing_9" mesh=— children=1  
+    [15] "camera_wing_SUB1_6" parent="camera_wing_9" mesh=— children=1  
+    [17] "camera_wing_SUB2_7" parent="camera_wing_9" mesh=— children=1  
+    [19] "camera_wing_SUB3_8" parent="camera_wing_9" mesh=— children=1  
+    [42] "frontflap_fl_26" parent="GLTF_SceneRootNode" mesh=— children=3  
+    [43] "frontflap_fl_SUB0_23" parent="frontflap_fl_26" mesh=— children=1  
+    [45] "frontflap_fl_SUB1_24" parent="frontflap_fl_26" mesh=— children=1  
+    [47] "frontflap_fl_SUB2_25" parent="frontflap_fl_26" mesh=— children=1  
+    [54] "a_frontwing_fl_01_33" parent="GLTF_SceneRootNode" mesh=— children=2  
+    [55] "a_frontwing_fl_01_SUB0_31" parent="a_frontwing_fl_01_33" mesh=— children=1  
+    [57] "a_frontwing_fl_01_SUB1_32" parent="a_frontwing_fl_01_33" mesh=— children=1  
+    [90] "rearwing_top_62" parent="GLTF_SceneRootNode" mesh=— children=4  
+    [91] "rearwing_top_SUB0_58" parent="rearwing_top_62" mesh=— children=1  
+    [93] "rearwing_top_SUB1_59" parent="rearwing_top_62" mesh=— children=1  
+    [95] "rearwing_top_SUB2_60" parent="rearwing_top_62" mesh=— children=1  
+    [97] "rearwing_top_SUB3_61" parent="rearwing_top_62" mesh=— children=1  
+    [99] "wing_mirror_l_66" parent="GLTF_SceneRootNode" mesh=— children=3  
+    [100] "wing_mirror_l_SUB0_63" parent="wing_mirror_l_66" mesh=— children=1  
+    [102] "wing_mirror_l_SUB1_64" parent="wing_mirror_l_66" mesh=— children=1  
+    [104] "wing_mirror_l_SUB2_65" parent="wing_mirror_l_66" mesh=— children=1  
+    [118] "DRS2_75" parent="GLTF_SceneRootNode" mesh=— children=1  
+    [119] "rearwingmoving_top_2_74" parent="DRS2_75" mesh=— children=1  
+    [166] "a_rearwing_top_105" parent="GLTF_SceneRootNode" mesh=— children=3  
+    [167] "a_rearwing_top_SUB0_102" parent="a_rearwing_top_105" mesh=— children=1  
+    [169] "a_rearwing_top_SUB1_103" parent="a_rearwing_top_105" mesh=— children=1  
+    [171] "a_rearwing_top_SUB2_104" parent="a_rearwing_top_105" mesh=— children=1  
+    [173] "a_frontflap_fr_108" parent="GLTF_SceneRootNode" mesh=— children=2  
+    [174] "a_frontflap_fr_SUB0_106" parent="a_frontflap_fr_108" mesh=— children=1  
+    [176] "a_frontflap_fr_SUB1_107" parent="a_frontflap_fr_108" mesh=— children=1  
+    [178] "a_wing_mirror_r_109" parent="GLTF_SceneRootNode" mesh=— children=1  
+    [213] "wing_mirror_r_138" parent="GLTF_SceneRootNode" mesh=— children=3  
+    [214] "wing_mirror_r_SUB0_135" parent="wing_mirror_r_138" mesh=— children=1  
+    [216] "wing_mirror_r_SUB1_136" parent="wing_mirror_r_138" mesh=— children=1  
+    [218] "wing_mirror_r_SUB2_137" parent="wing_mirror_r_138" mesh=— children=1  
+    [220] "a_camera_wing_141" parent="GLTF_SceneRootNode" mesh=— children=2  
+    [221] "a_camera_wing_SUB0_139" parent="a_camera_wing_141" mesh=— children=1  
+    [223] "a_camera_wing_SUB1_140" parent="a_camera_wing_141" mesh=— children=1  
+    [225] "nosecone_145" parent="GLTF_SceneRootNode" mesh=— children=3  
+    [226] "nosecone_SUB0_142" parent="nosecone_145" mesh=— children=1  
+    [228] "nosecone_SUB1_143" parent="nosecone_145" mesh=— children=1  
+    [230] "nosecone_SUB2_144" parent="nosecone_145" mesh=— children=1  
+    [250] "DRS1_165" parent="GLTF_SceneRootNode" mesh=— children=2  
+    [251] "a_rearwingmoving_top_160" parent="DRS1_165" mesh=— children=3  
+    [252] "a_rearwingmoving_top_SUB0_157" parent="a_rearwingmoving_top_160" mesh=— children=1  
+    [254] "a_rearwingmoving_top_SUB1_158" parent="a_rearwingmoving_top_160" mesh=— children=1  
+    [256] "a_rearwingmoving_top_SUB2_159" parent="a_rearwingmoving_top_160" mesh=— children=1  
+    [258] "rearwingmoving_top_164" parent="DRS1_165" mesh=— children=3  
+    [259] "rearwingmoving_top_SUB0_161" parent="rearwingmoving_top_164" mesh=— children=1  
+    [261] "rearwingmoving_top_SUB1_162" parent="rearwingmoving_top_164" mesh=— children=1  
+    [263] "rearwingmoving_top_SUB2_163" parent="rearwingmoving_top_164" mesh=— children=1  
+    [265] "frontwing_fl_01_169" parent="GLTF_SceneRootNode" mesh=— children=3  
+    [266] "frontwing_fl_01_SUB0_166" parent="frontwing_fl_01_169" mesh=— children=1  
+    [268] "frontwing_fl_01_SUB1_167" parent="frontwing_fl_01_169" mesh=— children=1  
+    [270] "frontwing_fl_01_SUB2_168" parent="frontwing_fl_01_169" mesh=— children=1  
+    [274] "a_wing_mirror_l_171" parent="GLTF_SceneRootNode" mesh=— children=1  
+    [276] "frontwing_fr_01_176" parent="GLTF_SceneRootNode" mesh=— children=3  
+    [277] "frontwing_fr_01_SUB0_173" parent="frontwing_fr_01_176" mesh=— children=1  
+    [279] "frontwing_fr_01_SUB1_174" parent="frontwing_fr_01_176" mesh=— children=1  
+    [281] "frontwing_fr_01_SUB2_175" parent="frontwing_fr_01_176" mesh=— children=1  
+    [332] "a_frontwing_fr_01_216" parent="GLTF_SceneRootNode" mesh=— children=2  
+    [333] "a_frontwing_fr_01_SUB0_214" parent="a_frontwing_fr_01_216" mesh=— children=1  
+    [335] "a_frontwing_fr_01_SUB1_215" parent="a_frontwing_fr_01_216" mesh=— children=1  
+    [352] "a_frontflap_fl_228" parent="GLTF_SceneRootNode" mesh=— children=2  
+    [353] "a_frontflap_fl_SUB0_226" parent="a_frontflap_fl_228" mesh=— children=1  
+    [355] "a_frontflap_fl_SUB1_227" parent="a_frontflap_fl_228" mesh=— children=1  
+    [370] "rearwing_top_miami_236" parent="GLTF_SceneRootNode" mesh=— children=1  
+    [379] "frontflap_fr_244" parent="GLTF_SceneRootNode" mesh=— children=3  
+    [380] "frontflap_fr_SUB0_241" parent="frontflap_fr_244" mesh=— children=1  
+    [382] "frontflap_fr_SUB1_242" parent="frontflap_fr_244" mesh=— children=1  
+    [384] "frontflap_fr_SUB2_243" parent="frontflap_fr_244" mesh=— children=1  
+
+  SCENE STRUCTURE (top 3 levels):
+    [0] "Sketchfab_model"  (1 children)
+      [1] "root"  (1 children)
+        [2] "GLTF_SceneRootNode"  (55 children)
+          [3] "a_hal_3"  (3 children)
+          [10] "suspension_spring_fr_4"  (1 children)
+          [12] "camera_wing_9"  (4 children)
+          [21] "frontspoiler_fm_12"  (2 children)
+          [26] "SUS_WBBOT_RR_15"  (2 children)
+          [31] "SUS_ROD_FR_19"  (1 children)
+          [37] "cockpit_22"  (2 children)
+          [42] "frontflap_fl_26"  (3 children)
+          [49] "SUS_WBBOT_RL_29"  (2 children)
+          [54] "a_frontwing_fl_01_33"  (2 children)
+          [59] "SUSP_LR_50"  (2 children)
+          [78] "diffuser_bm_53"  (2 children)
+          [83] "hal_57"  (3 children)
+          [90] "rearwing_top_62"  (4 children)
+          [99] "wing_mirror_l_66"  (3 children)
+          [106] "SUS_WBTOP_FL_73"  (4 children)
+          [118] "DRS2_75"  (1 children)
+          [121] "SUS_WBTOP_FR_82"  (4 children)
+          [133] "frontspoiler_fm_miami_83"  (1 children)
+          [135] "sidepod_fr_87"  (3 children)
+          [142] "floor_damage_l_92"  (4 children)
+          [151] "SUS_WBBOT_FR_101"  (4 children)
+          [166] "a_rearwing_top_105"  (3 children)
+          [173] "a_frontflap_fr_108"  (2 children)
+          [178] "a_wing_mirror_r_109"  (1 children)
+          [180] "SUS_WBTOP_RR_112"  (2 children)
+          [185] "floor_damage_r_117"  (4 children)
+          [194] "SUSP_RR_134"  (2 children)
+          [213] "wing_mirror_r_138"  (3 children)
+          [220] "a_camera_wing_141"  (2 children)
+          [225] "nosecone_145"  (3 children)
+          [232] "sidepod_fl_149"  (3 children)
+          [239] "SUS_ROD_FL_153"  (1 children)
+          [245] "suspension_spring_fl_154"  (1 children)
+          [247] "SUS_ROD_RL_156"  (1 children)
+          [250] "DRS1_165"  (2 children)
+          [265] "frontwing_fl_01_169"  (3 children)
+          [272] "g_Rain_Lights_170"  (1 children)
+          [274] "a_wing_mirror_l_171"  (1 children)
+          [276] "frontwing_fr_01_176"  (3 children)
+          [283] "HUB_RF_204"  (2 children)
+          [317] "SUS_WBBOT_FL_213"  (4 children)
+          [332] "a_frontwing_fr_01_216"  (2 children)
+          [337] "a_frontspoiler_fm_219"  (2 children)
+          [342] "topcanopy_bm_223"  (3 children)
+          [349] "SUS_ROD_RR_225"  (1 children)
+          [352] "a_frontflap_fl_228"  (2 children)
+          [357] "safetycell_235"  (6 children)
+          [370] "rearwing_top_miami_236"  (1 children)
+          [372] "driver_surroun_237"  (1 children)
+          [374] "SUS_WBTOP_RL_240"  (2 children)
+          [379] "frontflap_fr_244"  (3 children)
+          [386] "COCKPIT_HR_319"  (1 children)
+          [505] "_$$3DSimED$$__326"  (6 children)
+          [518] "HUB_LF_353"  (2 children)
+
+======================================================================
+  Mercedes W15 — Node Hierarchy
+======================================================================
+
+  WING-RELATED NODES:
+
+  SCENE STRUCTURE (top 3 levels):
+    [0] "Empty"  
+    [1] "Empty.002"  
+    [2] "Empty.003"  
+    [3] "Cube" → mesh="Cube.001" 
+    [6] "FL" → mesh="Cylinder" (2 children)
+      [4] "pirelli.001" → mesh="pirelli.001" 
+      [5] "pirelli.003" → mesh="pirelli.003" 
+    [7] "Cube.001" → mesh="Cube" 
+    [8] "Cube.002" → mesh="Cube.002" 
+    [9] "Cube.003" → mesh="Cube.003" 
+    [10] "Cube.004" → mesh="Cube.004" 
+    [11] "Cube.005" → mesh="Cube.005" 
+    [12] "Cube.006" → mesh="Cube.007" 
+    [13] "Cube.007" → mesh="Cube.006" 
+    [14] "Cube.009" → mesh="Cube.011" 
+    [15] "Cube.008" → mesh="Cube.008" 
+    [18] "rear left" → mesh="Cylinder.001" (2 children)
+      [16] "pirelli.002" → mesh="pirelli.002" 
+      [17] "pirelli.004" → mesh="pirelli.004" 
+    [19] "Cube.010" → mesh="Cube.009" 
+    [20] "Cube.011" → mesh="Cube.010" 
+    [24] "steering" → mesh="Cube.013" (3 children)
+      [21] "Cube.012" → mesh="Cube.012" 
+      [22] "Cube.014" → mesh="Cube.014" 
+      [23] "Cylinder.002" → mesh="Cylinder.002" 
+    [25] "Cylinder.003" → mesh="Cylinder.003" 
+    [26] "Cylinder.004" → mesh="Cylinder.004" 
+    [27] "Cube.013" → mesh="Cube.015" 
+    [28] "Empty.001"  
+    [29] "Cube.015" → mesh="Cube.016" 
+    [30] "Cube.016" → mesh="Cube.017" 
+    [31] "Cube.017" → mesh="Cube.018" 
+    [32] "Cube.019" → mesh="Cube.020" 
+    [33] "Cube.018" → mesh="Cube.021" 
+    [34] "Cylinder.005" → mesh="Cylinder.005" 
+    [35] "Cylinder.011" → mesh="Cylinder.011" 
+    [36] "Cube.020" → mesh="Cube.031" 
+    [37] "Cube.047" → mesh="Cube.062" 
+    [38] "amg logo" → mesh="amg logo" 
+    [39] "iwc_sponsor (1)" → mesh="iwc_sponsor (1)" 
+    [40] "iwc_sponsor (1).001" → mesh="iwc_sponsor (1).001" 
+    [41] "INEOS (1)" → mesh="INEOS (1)" 
+    [42] "INEOS (1).001" → mesh="INEOS (1).001" 
+    [43] "amd_png" → mesh="amd_png" 
+    [44] "amg logo.001" → mesh="amg logo.002" 
+    [45] "amd_png.001" → mesh="amd_png.001" 
+    [46] "petronas_png" → mesh="petronas_png" 
+    [47] "teamviewer" → mesh="teamviewer" 
+    [48] "petronas_png.001" → mesh="petronas_png.002" 
+    [49] "teamviewer.001" → mesh="teamviewer.001" 
+    [50] "teamviewer.002" → mesh="teamviewer.002" 
+    [51] "teamviewer.003" → mesh="teamviewer.003" 
+    [52] "44_lewis" → mesh="44_lewis" 
+    [53] "44_lewis.001" → mesh="44_lewis.001" 
+    [54] "44_lewis.002" → mesh="44_lewis.002" 
+    [55] "sndg_bw (1)" → mesh="sndg_bw (1)" 
+    [56] "sndg_bw (1).001" → mesh="sndg_bw (1).001" 
+    [57] "petronas_png.002" → mesh="petronas_png.001" 
+    [58] "Cylinder.006" → mesh="Cylinder.006" 
+    [59] "pirelli" → mesh="pirelli" 
+    [60] "akkodis" → mesh="akkodis" 
+    [61] "Mercedes-Logo" → mesh="Mercedes-Logo" 
+    [62] "Mercedes-Logo.001" → mesh="Mercedes-Logo.001" 
+    [63] "petronas_logo" → mesh="petronas_logo" 
+    [64] "sndg_bw (1).002" → mesh="sndg_bw (1).002" 
+    [65] "sndg_bw (1).003" → mesh="sndg_bw (1).003" 
+    [66] "stynium" → mesh="stynium" 
+    [67] "crowdstrike" → mesh="crowdstrike" 
+    [68] "crowdstrike.001" → mesh="crowdstrike.001" 
+    [69] "crowdstrike.002" → mesh="crowdstrike.002" 
+    [70] "teamviewer.004" → mesh="teamviewer.004" 
+    [71] "teamviewer.005" → mesh="teamviewer.005" 
+    [74] "FR" → mesh="Cylinder.007" (2 children)
+      [72] "pirelli.005" → mesh="pirelli.005" 
+      [73] "pirelli.006" → mesh="pirelli.006" 
+    [77] "rear right" → mesh="Cylinder.008" (2 children)
+      [75] "pirelli.007" → mesh="pirelli.007" 
+      [76] "pirelli.008" → mesh="pirelli.008" 
+
+======================================================================
+  McLaren MCL38 — Node Hierarchy
+======================================================================
+
+  WING-RELATED NODES:
+    [3] "front_wheel_windlet_0" parent="GLTF_SceneRootNode" mesh=— children=1  
+    [8] "rear_wing_2" parent="GLTF_SceneRootNode" mesh=— children=2  
+    [11] "front_wing_3" parent="GLTF_SceneRootNode" mesh=— children=2  
+    [23] "rear_tire_7" parent="GLTF_SceneRootNode" mesh=— children=7  
+    [31] "front_tire_8" parent="GLTF_SceneRootNode" mesh=— children=7  
+
+  SCENE STRUCTURE (top 3 levels):
+    [0] "Sketchfab_model"  (1 children)
+      [1] "root"  (1 children)
+        [2] "GLTF_SceneRootNode"  (9 children)
+          [3] "front_wheel_windlet_0"  (1 children)
+          [5] "suspension_units_1"  (2 children)
+          [8] "rear_wing_2"  (2 children)
+          [11] "front_wing_3"  (2 children)
+          [14] "exhaust_4"  (1 children)
+          [16] "headrest_5"  (1 children)
+          [18] "main_body_6"  (4 children)
+          [23] "rear_tire_7"  (7 children)
+          [31] "front_tire_8"  (7 children)

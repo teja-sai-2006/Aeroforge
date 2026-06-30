@@ -1,0 +1,24 @@
+{
+  "name": "aeroforge",
+  "version": "1.0.0",
+  "description": "AEROFORGE",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite dist",
+    "serve": "vite dist",
+    "build": "vite build dist",
+    "preview": "vite preview dist",
+    "analyze": "node analyze_garage.mjs",
+    "dump:all": "node dump_all_mats.mjs",
+    "dump:garage": "node dump_garage_glb.mjs",
+    "dump:hierarchy": "node dump_hierarchy.mjs",
+    "dump:meshes": "node dump_meshes.mjs"
+  },
+  "dependencies": {
+    "three": "^0.164.1"
+  },
+  "devDependencies": {
+    "vite": "^5.3.1"
+  }
+}
